@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "e2015a68-d229-4e95-8fbd-e62ac43093d1",
+  "name": "Abitare · Blog Casa",
+  "revision": 0,
+  "resources": [
+    {
+      "id": "552e7425-0e10-4119-b474-7d8bbd366a36",
+      "name": "soggiorno.png",
+      "kind": "image",
+      "mime": "image/png",
+      "path": "assets/soggiorno.png"
+    },
+    {
+      "id": "1d319fa9-10ab-47e6-8db4-94c490ba03ca",
+      "name": "cucina.png",
+      "kind": "image",
+      "mime": "image/png",
+      "path": "assets/cucina.png"
+    },
+    {
+      "id": "2da6e6fa-d72b-424d-873b-1881df270c22",
+      "name": "luce.png",
+      "kind": "image",
+      "mime": "image/png",
+      "path": "assets/luce.png"
+    },
+    {
+      "id": "d4c8f659-a00e-45c3-96e6-e3ae1051b221",
+      "name": "piante.png",
+      "kind": "image",
+      "mime": "image/png",
+      "path": "assets/piante.png"
+    },
+    {
+      "id": "c0661706-1b95-4d32-807d-2ccfcf4c1cf1",
+      "name": "studio.png",
+      "kind": "image",
+      "mime": "image/png",
+      "path": "assets/studio.png"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "270a5b35-ec3f-4bec-a086-81a9ae4103d7",
+      "name": "Articoli di casa",
+      "variables": {
+        "title": "Un soggiorno che accoglie",
+        "description": "Materiali caldi e idee per uno spazio da vivere.",
+        "url": "casa.example/blog/soggiorno",
+        "image": "552e7425-0e10-4119-b474-7d8bbd366a36",
+        "slug": "soggiorno"
+      },
+      "scenes": [
+        {
+          "id": "408a71ee-7599-48ab-b1cd-afcccb3f182a",
+          "name": "OG Image · Casa",
+          "width": 1200,
+          "height": 630,
+          "background": "#6b270e",
+          "durationMs": 4000,
+          "elements": [
+            {
+              "id": "93143ef8-8fd7-4a67-8ad0-b358ca57fab8",
+              "name": "Pannello foto",
+              "kind": "rect",
+              "x": 755,
+              "y": 35,
+              "width": 410,
+              "height": 560,
+              "rotation": 0,
+              "fill": "#f69a55",
+              "opacity": 1,
+              "animations": []
+            },
+            {
+              "id": "09e585c7-2dd6-4b2b-9dcc-13b84df51ba0",
+              "name": "Immagine articolo",
+              "kind": "image",
+              "x": 775,
+              "y": 114,
+              "width": 370,
+              "height": 370,
+              "rotation": 0,
+              "fill": "#b9fa79",
+              "opacity": 1,
+              "animations": [],
+              "assetId": "552e7425-0e10-4119-b474-7d8bbd366a36",
+              "assetVariable": "image"
+            },
+            {
+              "id": "8ce6e11d-6cda-4c96-9b44-885a85857c30",
+              "name": "Accento",
+              "kind": "rect",
+              "x": 60,
+              "y": 58,
+              "width": 86,
+              "height": 9,
+              "rotation": 0,
+              "fill": "#ffbd83",
+              "opacity": 1,
+              "animations": []
+            },
+            {
+              "id": "dc6467a2-73a4-4012-96df-d0d4a746d939",
+              "name": "Rubrica",
+              "kind": "text",
+              "x": 60,
+              "y": 88,
+              "width": 650,
+              "height": 45,
+              "rotation": 0,
+              "fill": "#ffe0bc",
+              "opacity": 1,
+              "animations": [],
+              "text": "ABITARE  /  IL BLOG",
+              "fontSize": 26,
+              "fontFamily": "Arial"
+            },
+            {
+              "id": "19412c73-1ec6-43a9-b923-61469dd360ee",
+              "name": "Titolo articolo",
+              "kind": "text",
+              "x": 60,
+              "y": 176,
+              "width": 650,
+              "height": 190,
+              "rotation": 0,
+              "fill": "#fff5e8",
+              "opacity": 1,
+              "animations": [],
+              "text": "{{title}}",
+              "fontSize": 59,
+              "fontFamily": "Arial"
+            },
+            {
+              "id": "f04afe64-5938-483b-a57e-725b9d95ad18",
+              "name": "Descrizione",
+              "kind": "text",
+              "x": 60,
+              "y": 390,
+              "width": 630,
+              "height": 112,
+              "rotation": 0,
+              "fill": "#ffcf9f",
+              "opacity": 1,
+              "animations": [],
+              "text": "{{description}}",
+              "fontSize": 30,
+              "fontFamily": "Arial"
+            },
+            {
+              "id": "0a7e0c0a-7697-469c-aab4-a78944fb6bab",
+              "name": "URL",
+              "kind": "text",
+              "x": 60,
+              "y": 558,
+              "width": 690,
+              "height": 40,
+              "rotation": 0,
+              "fill": "#fff5e8",
+              "opacity": 1,
+              "animations": [],
+              "text": "{{url}}",
+              "fontSize": 21,
+              "fontFamily": "Arial"
+            }
+          ],
+          "tracks": []
+        }
+      ],
+      "records": [
+        {
+          "title": "Un soggiorno che accoglie",
+          "description": "Materiali caldi e idee per uno spazio da vivere.",
+          "url": "casa.example/blog/soggiorno",
+          "image": "552e7425-0e10-4119-b474-7d8bbd366a36",
+          "slug": "soggiorno"
+        },
+        {
+          "title": "Una cucina più funzionale",
+          "description": "Organizza gli spazi e ritrova il piacere di cucinare.",
+          "url": "casa.example/blog/cucina",
+          "image": "1d319fa9-10ab-47e6-8db4-94c490ba03ca",
+          "slug": "cucina"
+        },
+        {
+          "title": "La luce naturale in casa",
+          "description": "Piccoli interventi per stanze luminose.",
+          "url": "casa.example/blog/luce",
+          "image": "2da6e6fa-d72b-424d-873b-1881df270c22",
+          "slug": "luce"
+        },
+        {
+          "title": "Verde negli spazi piccoli",
+          "description": "Cinque idee per portare le piante in ogni stanza.",
+          "url": "casa.example/blog/piante",
+          "image": "d4c8f659-a00e-45c3-96e6-e3ae1051b221",
+          "slug": "piante"
+        },
+        {
+          "title": "Lo studio che mancava",
+          "description": "Un angolo di lavoro semplice e personale.",
+          "url": "casa.example/blog/studio",
+          "image": "c0661706-1b95-4d32-807d-2ccfcf4c1cf1",
+          "slug": "studio"
+        }
+      ]
+    }
+  ]
+}

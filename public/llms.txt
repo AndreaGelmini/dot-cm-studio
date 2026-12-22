@@ -1,0 +1,7 @@
+# DOT CM Studio (formerly detihnnt)
+
+> Local-first creative automation studio. AI agents prepare a versioned project JSON; the user previews and renders static assets or batches in the browser.
+
+- [JSON connector and agent workflow](agent-guide.md): data contract, safe edits, variables, assets, examples and limitations.
+
+The local repository and each example include AGENTS.md for OpenCode and Codex. No remote agent API is required or implemented.

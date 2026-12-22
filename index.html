@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="__BRAND_BACKGROUND__" />
+    <meta
+      name="description"
+      content="Local-first, agent-ready creative automation studio. Design once. Create many."
+    />
+    <title>__BRAND_NAME__ · Creative Automation</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/brand/icon-192.png" />
+    <link rel="stylesheet" href="/src/brand/tokens.css" />
+    <link rel="stylesheet" href="/src/brand/splash.css" />
+  </head>
+  <body style="margin: 0; background: var(--brand-background)">
+    <div
+      id="startup-splash"
+      class="is-playing"
+      data-mode="startup"
+      aria-hidden="true"
+    >
+      <div class="splash-identity">
+        <!-- BRAND_SPLASH -->
+      </div>
+    </div>
+    <noscript
+      ><style>
+        #startup-splash {
+          display: none !important;
+        }
+      </style>
+      <p style="color: var(--brand-foreground); padding: 24px">
+        DOT CM Studio requires JavaScript.
+      </p></noscript
+    >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "DOT CM Studio",
+  "wordmark": "dot cm studio.",
+  "tagline": "Design once. Create many.",
+  "supportingText": "Local-first · Agent-ready",
+  "colors": {
+    "primary": "#5CA4FF",
+    "accent": "#FFB75C",
+    "background": "#10161E",
+    "foreground": "#F3F6FA",
+    "surface": "#303B49"
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="214" viewBox="0 0 240 214" role="img">
+  <title>DOT CM Studio — refined master mark</title>
+  <desc>Two blue echoes, an angular lowercase d and an amber parallelogram. All negative spaces are transparent.</desc>
+  <path id="echo1" fill="#5CA4FF" d="M64 87 C32 87 8 111 8 141 C8 171 32 195 64 195 C38 195 19 171 19 141 C19 111 38 87 64 87 Z"/>
+  <path id="echo2" fill="#5CA4FF" d="M82 85 C50 85 26 110 26 140 C26 170 50 195 82 195 C56 195 37 170 37 140 C37 110 56 85 82 85 Z"/>
+  <path id="main-mark" fill="#5CA4FF" fill-rule="evenodd" d="M142 45 L179 20 V155 L142 195 H100 C68 195 44 170 44 139.5 C44 109 68 84 100 84 H142 Z M142 115 H104 C90 115 79 125 79 139.5 C79 154 90 164 104 164 H142 Z"/>
+  <path id="amber" fill="#FFB75C" d="M189 155 H233 L196 195 H152 Z"/>
+</svg>

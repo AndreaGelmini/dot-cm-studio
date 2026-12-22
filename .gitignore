@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+*.log
+__pycache__/
+playwright-report/
+test-results/
+coverage/
+*.zip
+.detihnnt/
+.env
+.env.*
+!.env.example
+
+# Generated legal notices and corresponding source snapshot
+public/legal/

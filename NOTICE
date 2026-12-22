@@ -1,0 +1,17 @@
+DOT CM Studio (originally detihnnt)
+Project conceived and maintained by Andrea Gelmini.
+Copyright (c) 2026 Andrea Gelmini and respective contributors, where copyright subsists.
+
+The project's original software is licensed under GNU AGPL version 3 only
+(SPDX: AGPL-3.0-only); see LICENSE. Under section 7(b), preserve the project
+attribution above in the legal notices of redistributed covered software,
+or in the corresponding source. Under section 7(c), reasonably identify
+modified versions as modified and do not misrepresent their origin.
+These terms apply only to material for which the relevant copyright holder
+may grant them, and do not require a separate commercial permission or
+submission of changes to the upstream repository.
+
+No trademark or branding rights are granted by the software license.
+See BRAND-LICENSE.md for permissions relating to the official identity.
+Third-party components retain their own licenses; see public/THIRD_PARTY_NOTICES.txt.
+The software is provided without warranties as specified in LICENSE.

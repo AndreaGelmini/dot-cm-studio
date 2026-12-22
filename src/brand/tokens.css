@@ -1,0 +1,8 @@
+/* Generated from brand/brand.json by npm run brand:generate. */
+:root {
+  --brand-primary: #5CA4FF;
+  --brand-accent: #FFB75C;
+  --brand-background: #10161E;
+  --brand-foreground: #F3F6FA;
+  --brand-surface: #303B49;
+}
